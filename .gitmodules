@@ -1,0 +1,3 @@
+[submodule "Deception"]
+	path = Deception
+	url = https://github.com/duijkere/fortinet-telco-secops-platform-deception-use-case.git
